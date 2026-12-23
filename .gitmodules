@@ -1,7 +1,7 @@
 [submodule "NFs/amf"]
 	path = NFs/amf
-	url = https://github.com/Jasonkuo23/amf.git
-	branch = feat/n3iwf-N2-share-memory
+	url = https://github.com/nycu-ucr/amf.git
+	branch = n3iwf
 [submodule "NFs/ausf"]
 	path = NFs/ausf
 	url = https://github.com/nycu-ucr/ausf.git
@@ -36,12 +36,12 @@
 	branch = next
 [submodule "onvm-upf"]
 	path = NFs/onvm-upf
-	url = https://github.com/Jasonkuo23/onvm-upf.git
-	branch = feat/n3iwf
+	url = https://github.com/nycu-ucr/onvm-upf.git
+	branch = n3iwf
 [submodule "xio"]
 	path = NFs/xio
 	url = https://github.com/nycu-ucr/onvmpoller.git
-	branch = nrdc-test
+	branch = feat/n2-shm-xio
 [submodule "webconsole"]
 	path = webconsole
 	url = https://github.com/free5gc/webconsole.git
@@ -53,5 +53,5 @@
 	url = https://github.com/openairinterface/openairinterface5g.git
 [submodule "NFs/n3iwf"]
 	path = NFs/n3iwf
-	url = https://github.com/Jasonkuo23/n3iwf.git
-	branch = feat/L25GC-plus
+	url = https://github.com/nycu-ucr/n3iwf.git
+	branch = main
